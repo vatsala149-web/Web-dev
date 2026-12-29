@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+.card {
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #e07a5f;
+}
+
+h1,
+h2 {
+    color: #a84830;
+}
